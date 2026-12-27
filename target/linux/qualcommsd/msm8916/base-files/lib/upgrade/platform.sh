@@ -6,6 +6,7 @@ platform_check_image() {
 
 platform_do_upgrade() {
 	case "$(board_name)" in
+	thwc,ufi003|\
 	yiming,uz801-v3|\
 	zhiboxin,zbx002)
 		CI_KERNPART="boot"
@@ -20,6 +21,7 @@ platform_do_upgrade() {
 
 platform_copy_config() {
 	case "$(board_name)" in
+	thwc,ufi003|\
 	yiming,uz801-v3|\
 	zhiboxin,zbx002)
 		emmc_copy_config

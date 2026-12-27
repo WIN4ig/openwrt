@@ -4,6 +4,7 @@
 board_config_update
 
 case "$(board_name)" in
+thwc,ufi003|\
 yiming,uz801-v3|\
 zhiboxin,zbx002)
 	ucidef_set_interface_lan "usb0"

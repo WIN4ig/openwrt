@@ -8,6 +8,18 @@ define Device/msm8916-common
 		kmod-usb-gadget-ncm kmod-usb-gadget-serial uboot-envtools
 endef
 
+define Device/thwc_ufi003
+	$(call Device/msm8916-common)
+	DEVICE_VENDOR := THWC
+	DEVICE_MODEL := UFI003
+	DEVICE_DTS := msm8916-thwc-ufi003
+	EDL_GPT := thwc_ufi003.gpt
+	EDL_DISK_SECTORS := 7569408
+	# With the stock sbl1 USB fastboot does not enumerate in U-Boot
+	EDL_SBL1 := msm8916-sbl1.mbn
+endef
+TARGET_DEVICES += thwc_ufi003
+
 define Device/yiming_uz801-v3
 	$(call Device/msm8916-common)
 	DEVICE_VENDOR := Yiming

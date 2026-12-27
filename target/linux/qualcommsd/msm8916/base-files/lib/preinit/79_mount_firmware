@@ -21,6 +21,7 @@ mount_firmware_partitions() {
 	local dev
 
 	case "$(board_name)" in
+	thwc,ufi003|\
 	yiming,uz801-v3|\
 	zhiboxin,zbx002)
 		dev="$(find_mmc_part modem)"

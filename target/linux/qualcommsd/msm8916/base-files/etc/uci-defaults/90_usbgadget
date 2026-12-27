@@ -8,6 +8,7 @@
 # in board.d/02_network; the kernel would use random ones on every boot, and
 # the host would see a new network adapter each time.
 case "$(board_name)" in
+thwc,ufi003|\
 yiming,uz801-v3|\
 zhiboxin,zbx002)
 	# keep a gadget chosen by the user

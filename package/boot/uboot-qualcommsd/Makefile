@@ -22,6 +22,12 @@ define U-Boot/Default
   HIDDEN:=1
 endef
 
+define U-Boot/thwc_ufi003
+  NAME:=THWC UFI003
+  BUILD_DEVICES:=thwc_ufi003
+  UBOOT_CONFIG:=dragonboard410c msm8916-openwrt msm8916-thwc-ufi003
+endef
+
 define U-Boot/yiming_uz801-v3
   NAME:=Yiming UZ801 v3
   BUILD_DEVICES:=yiming_uz801-v3
@@ -35,6 +41,7 @@ define U-Boot/zhiboxin_zbx002
 endef
 
 UBOOT_TARGETS := \
+	thwc_ufi003 \
 	yiming_uz801-v3 \
 	zhiboxin_zbx002
 
