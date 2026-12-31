@@ -1,5 +1,7 @@
 // SPDX-License-Identifier: GPL-2.0-only
 
+#include <dt-bindings/thermal/thermal.h>
+
 /*
  * OpenWrt additions common to the MSM8916 LTE sticks. Include after
  * msm8916-ufi.dtsi (or a board based on it).
@@ -44,5 +46,46 @@
 &pm8916_0 {
 	rtc@6000 {
 		status = "disabled";
+	};
+};
+
+&wcnss_wifi {
+	#cooling-cells = <2>;
+};
+
+&{/thermal-zones/cpu0-1-thermal} {
+	trips {
+		wifi_alert: wifi-trip {
+			temperature = <65000>;
+			hysteresis = <3000>;
+			type = "passive";
+		};
+	};
+
+	cooling-maps {
+		wifi_map {
+			trip = <&wifi_alert>;
+			cooling-device = <&wcnss_wifi THERMAL_NO_LIMIT THERMAL_NO_LIMIT>;
+		};
+	};
+};
+
+&{/thermal-zones/pm8916-thermal} {
+	trips {
+		pmic_alert: pmic-trip {
+			temperature = <90000>;
+			hysteresis = <5000>;
+			type = "passive";
+		};
+	};
+
+	cooling-maps {
+		pmic_map {
+			trip = <&pmic_alert>;
+			cooling-device = <&CPU0 THERMAL_NO_LIMIT THERMAL_NO_LIMIT>,
+					 <&CPU1 THERMAL_NO_LIMIT THERMAL_NO_LIMIT>,
+					 <&CPU2 THERMAL_NO_LIMIT THERMAL_NO_LIMIT>,
+					 <&CPU3 THERMAL_NO_LIMIT THERMAL_NO_LIMIT>;
+		};
 	};
 };
