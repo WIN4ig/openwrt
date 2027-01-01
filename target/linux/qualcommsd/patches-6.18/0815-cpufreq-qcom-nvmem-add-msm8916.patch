@@ -1,13 +1,12 @@
 --- a/drivers/cpufreq/qcom-cpufreq-nvmem.c
 +++ b/drivers/cpufreq/qcom-cpufreq-nvmem.c
-@@ -416,6 +416,12 @@
- 	.genpd_names = qcs404_genpd_names,
+@@ -419,6 +419,11 @@ static const struct qcom_cpufreq_match_data match_data_qcs404 = {
+ 	.num_pd_names = 1,
  };
  
-+static const char *msm8916_genpd_names[] = { "cpr", NULL };
-+
 +static const struct qcom_cpufreq_match_data match_data_msm8916 = {
-+	.genpd_names = msm8916_genpd_names,
++	.pd_names = (const char *[]) { "cpr" },
++	.num_pd_names = 1,
 +};
 +
  static const struct qcom_cpufreq_match_data match_data_ipq6018 = {
