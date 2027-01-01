@@ -4,9 +4,9 @@
  			interconnects = <&bimc MASTER_AMPSS_M0 &bimc SLAVE_EBI_CH0>;
  			interconnect-names = "cpu-mem";
  			#cooling-cells = <2>;
--			power-domains = <&CPU_PD0>;
+-			power-domains = <&cpu_pd0>;
 -			power-domain-names = "psci";
-+			power-domains = <&CPU_PD0>, <&cpr>;
++			power-domains = <&cpu_pd0>, <&cpr>;
 +			power-domain-names = "psci", "cpr";
  			qcom,acc = <&cpu0_acc>;
  			qcom,saw = <&cpu0_saw>;
@@ -15,9 +15,9 @@
  			interconnects = <&bimc MASTER_AMPSS_M0 &bimc SLAVE_EBI_CH0>;
  			interconnect-names = "cpu-mem";
  			#cooling-cells = <2>;
--			power-domains = <&CPU_PD1>;
+-			power-domains = <&cpu_pd1>;
 -			power-domain-names = "psci";
-+			power-domains = <&CPU_PD1>, <&cpr>;
++			power-domains = <&cpu_pd1>, <&cpr>;
 +			power-domain-names = "psci", "cpr";
  			qcom,acc = <&cpu1_acc>;
  			qcom,saw = <&cpu1_saw>;
@@ -26,9 +26,9 @@
  			interconnects = <&bimc MASTER_AMPSS_M0 &bimc SLAVE_EBI_CH0>;
  			interconnect-names = "cpu-mem";
  			#cooling-cells = <2>;
--			power-domains = <&CPU_PD2>;
+-			power-domains = <&cpu_pd2>;
 -			power-domain-names = "psci";
-+			power-domains = <&CPU_PD2>, <&cpr>;
++			power-domains = <&cpu_pd2>, <&cpr>;
 +			power-domain-names = "psci", "cpr";
  			qcom,acc = <&cpu2_acc>;
  			qcom,saw = <&cpu2_saw>;
@@ -37,9 +37,9 @@
  			interconnects = <&bimc MASTER_AMPSS_M0 &bimc SLAVE_EBI_CH0>;
  			interconnect-names = "cpu-mem";
  			#cooling-cells = <2>;
--			power-domains = <&CPU_PD3>;
+-			power-domains = <&cpu_pd3>;
 -			power-domain-names = "psci";
-+			power-domains = <&CPU_PD3>, <&cpr>;
++			power-domains = <&cpu_pd3>, <&cpr>;
 +			power-domain-names = "psci", "cpr";
  			qcom,acc = <&cpu3_acc>;
  			qcom,saw = <&cpu3_saw>;

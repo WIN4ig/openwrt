@@ -27,8 +27,9 @@ out.
  #include <linux/soc/qcom/smem_state.h>
  #include <linux/soc/qcom/wcnss_ctrl.h>
  #include <net/ipv6.h>
-@@ -1636,6 +1637,83 @@
- 	return ret;
+@@ -1652,7 +1653,84 @@
+ 	qcom_smem_state_put(wcn->tx_rings_empty_state);
+ 	qcom_smem_state_put(wcn->tx_enable_state);
  }
  
 +/* ---- Thermal mitigation ---- */

@@ -7,7 +7,7 @@
 +			interconnects = <&bimc MASTER_AMPSS_M0 &bimc SLAVE_EBI_CH0>;
 +			interconnect-names = "cpu-mem";
  			#cooling-cells = <2>;
- 			power-domains = <&CPU_PD0>;
+ 			power-domains = <&cpu_pd0>;
  			power-domain-names = "psci";
 @@ -156,6 +158,8 @@
  			enable-method = "psci";
@@ -16,7 +16,7 @@
 +			interconnects = <&bimc MASTER_AMPSS_M0 &bimc SLAVE_EBI_CH0>;
 +			interconnect-names = "cpu-mem";
  			#cooling-cells = <2>;
- 			power-domains = <&CPU_PD1>;
+ 			power-domains = <&cpu_pd1>;
  			power-domain-names = "psci";
 @@ -171,6 +175,8 @@
  			enable-method = "psci";
@@ -25,7 +25,7 @@
 +			interconnects = <&bimc MASTER_AMPSS_M0 &bimc SLAVE_EBI_CH0>;
 +			interconnect-names = "cpu-mem";
  			#cooling-cells = <2>;
- 			power-domains = <&CPU_PD2>;
+ 			power-domains = <&cpu_pd2>;
  			power-domain-names = "psci";
 @@ -186,6 +192,8 @@
  			enable-method = "psci";
@@ -34,7 +34,7 @@
 +			interconnects = <&bimc MASTER_AMPSS_M0 &bimc SLAVE_EBI_CH0>;
 +			interconnect-names = "cpu-mem";
  			#cooling-cells = <2>;
- 			power-domains = <&CPU_PD3>;
+ 			power-domains = <&cpu_pd3>;
  			power-domain-names = "psci";
 @@ -239,15 +247,19 @@
  
