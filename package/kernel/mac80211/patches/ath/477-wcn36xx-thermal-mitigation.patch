@@ -220,15 +220,17 @@ out.
  extern unsigned int wcn36xx_dbg_mask;
  
  enum wcn36xx_debug_mask {
-@@ -299,6 +301,11 @@
+@@ -297,8 +299,13 @@
+ 	struct ieee80211_supported_band *band;
+ 	struct ieee80211_channel *channel;
  
- 	spinlock_t survey_lock;		/* protects chan_survey */
- 	struct wcn36xx_chan_survey	*chan_survey;
-+
 +	/* Thermal mitigation (WCN36XX_HAL_SET_THERMAL_MITIGATION_REQ) */
 +	struct thermal_cooling_device	*thermal_cdev;
 +	struct work_struct	thermal_work;
 +	unsigned long		thermal_level;
++
+ 	spinlock_t survey_lock;		/* protects chan_survey */
+ 	struct wcn36xx_chan_survey	chan_survey[];
  };
  
  static inline bool wcn36xx_is_fw_version(struct wcn36xx *wcn,
